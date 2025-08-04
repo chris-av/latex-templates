@@ -1,0 +1,7 @@
+# dot env
+*.env
+*.env.*
+
+# temporary notes
+*.tmp.txt
+*.tmp.md

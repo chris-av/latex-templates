@@ -1,0 +1,132 @@
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+\documentclass[10pt,twoside]{book}
+
+\usepackage[english]{babel}
+
+\usepackage{mathptmx}
+\usepackage{lipsum}
+\usepackage[
+  paperwidth=5in,
+  paperheight=8in,
+  margin=0.5in
+  % other options
+]{geometry}
+
+
+%\pretitle{\begin{center}\Huge\bfseries}
+%	\title{The Title}
+%	\posttitle{\par\vskip1em{\normalfont\normalsize\scshape the subtitle\par\vfill}\end{center}}
+%\author{Christian Valenzuela}
+%\predate{\vfill\begin{center}\large}
+
+\title{\itshape Working Title}
+\author{Christian Valenzuela}
+\date{\today}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext, newtxmath}
+\usepackage{color}
+\definecolor{RoyalRed}{RGB}{157,16, 45}
+\usepackage{titlesec}
+\usepackage{epigraph}
+\usepackage{fancyhdr}
+
+\def\mytitle{An American Epic}
+
+\usepackage[style=authoryear-ibid,sortcites=true,sorting=nyt,backend=biber]{biblatex}
+\addbibresource{bibliography.bib}
+\setlength{\biblabelsep}{0pt}
+
+\pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{% this formats the header as normal case
+  \markboth{\chaptername
+  \ \thechapter.\ #1}{}}
+  \fancyhf{}
+  \fancyhead[LE, RO]{\thepage}
+  \fancyhead[RE, LO]{\itshape\leftmark}
+  \fancyfoot[CE, CO]{\mytitle}
+  \fancyfoot[LE, RO]{\thepage}
+
+
+  \titleformat{\chapter}[display]
+  {\normalsize \huge  \color{RoyalRed}}% format
+  {\flushright\normalsize \color{RoyalRed}%
+  \MakeUppercase{\chaptertitlename}\hspace{1ex}%
+  {\fontsize{60}{60}\selectfont\thechapter}}%
+  {10 pt}%
+  {\hrule\itshape\bfseries\huge}% adding hline in the beginning of this line leads to error?
+
+  \begin{document}
+
+  \maketitle 
+  \newpage
+
+  % copyright page
+
+  \thispagestyle{empty}
+  %% copyrightpage
+  \begingroup
+  \footnotesize
+  \parindent 0pt
+  \parskip \baselineskip
+  \textcopyright{} 2013 Jubobs \\
+  All rights reserved.
+
+  This work may be distributed and/or modified under the conditions
+  of the Jubobs License.
+
+  The Current Maintainer of this work is Jubobs.
+
+  \lipsum[1-2]
+
+  \begin{center}
+    99 32 11 88 48 01\hspace{2em}9 9 8 6 5 4 %1 
+  \end{center}
+
+  \begin{center}
+    \begin{tabular}{ll}
+      First edition:  & May 2013 \\
+      Second impression, with minor extensions & January 2009 \\
+      Third impression, with minor extensions & May 2013 
+    \end{tabular}
+  \end{center}
+
+  \vfill
+
+  Bobs, Ju.\\
+  \hspace*{2em} Me, myself, and I / Jubobs. -- \\
+  \hspace*{1em} Toilet-paper Press ed. \\
+  \hspace*{2em} p. \hspace*{2em} cm. \\
+  \hspace*{2em} Includes illustrations, bibliographical references and index. \\
+  \hspace*{2em} ISBN \\
+  \hspace*{2em} 1. Book design \hspace*{2em} I. Title
+
+
+  \vfill
+
+  The Toilet Paper Press, \\
+  Portland, OR \\
+  \texttt{toiletpaper dot press (at) jubobs dot com}
+
+  %%%%{\LARGE\plogo}
+  \vspace*{2\baselineskip}
+
+
+  \endgroup
+  \clearpage
+
+  \chapter{Beginning}
+  \epigraph{ \footnotesize \textit{Before all of history was swept away, the Earth was green and the fruits ripe. Though they did not know peace, neither too did they know true calamity.}}{\textsc{Unknown}} % find a better quote
+
+  {\small
+  Here we are today in a world full of uncertainty and discord, just you and me. I swear to you that these words are the only things I have to be able to connect with you, reader. What else is there? A social media post? A sign with a clever rhyme written in sharpie? Please. Though we are connected, we have become more distant than ever before. It's the tragedy of the century. 
+  }
+
+
+
+  \nocite{*}
+  \printbibliography[heading=bibintoc,title={Works Cited}]
+\end{document}

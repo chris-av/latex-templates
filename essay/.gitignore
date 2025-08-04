@@ -1,0 +1,22 @@
+# output files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.gz
+*.log
+*.pdf
+*.synctex.gz
+*.xml
+
+# dirs
+output/*
+feedback/*
+
+# dot env
+.env
+.env.*
+
+# tmp files
+*.tmp.txt
+*.tmp.md
